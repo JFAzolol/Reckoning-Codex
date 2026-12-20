@@ -16,7 +16,7 @@ Requires Windows x64 and Microsoft Edge WebView2 Runtime. The executable is unsi
 
 ## World map
 
-Open **Map** from the main window or Mini mode. Choose a region on the world map, click a city or zone, or jump straight to a destination from the menu. Scroll to zoom and drag to pan. The maps work offline.
+Open **World map** beside **Library** in Full layout or choose **Map** in Mini mode. Switching layouts keeps the same destination. Choose a region on the world map, click a city or zone, or jump straight to a destination from the menu. Scroll to zoom and drag to pan. The maps work offline.
 
 ## Windows updates
 
