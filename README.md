@@ -2,7 +2,7 @@
 
 An unofficial offline reference for *Warhammer Online — Return of Reckoning*.
 
-**[Download Reckoning Codex for Windows x64 (ZIP, 131 MB)](https://github.com/JFAzolol/Reckoning-Codex/releases/latest/download/Reckoning-Codex-Windows.zip)**
+**[Download Reckoning Codex for Windows x64 (ZIP)](https://github.com/JFAzolol/Reckoning-Codex/releases/latest/download/Reckoning-Codex-Windows.zip)**
 
 [Release notes and checksums](https://github.com/JFAzolol/Reckoning-Codex/releases/latest)
 
@@ -13,6 +13,14 @@ An unofficial offline reference for *Warhammer Online — Return of Reckoning*.
 3. Press **/** to search or **Ctrl + Shift + M** to switch to Mini mode. Select **Pin** to keep the mini window on top.
 
 Requires Windows x64 and Microsoft Edge WebView2 Runtime. The executable is unsigned. No game installation or account is required. External source links require internet access.
+
+## World map
+
+Open **Map** from the main window or Mini mode. Choose a region on the world map, click a city or zone, or jump straight to a destination from the menu. Scroll to zoom and drag to pan. The maps work offline.
+
+## Windows updates
+
+If you have 2.0.30 or earlier, download and extract the ZIP once. Open the new copy under the same Windows account to keep your profile. Future versions can be installed from **Settings → Windows updates**. You can turn off the startup check there.
 
 ## Inside the Codex
 
