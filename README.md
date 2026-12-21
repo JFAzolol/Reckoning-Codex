@@ -8,9 +8,9 @@ An unofficial offline reference for *Warhammer Online — Return of Reckoning*.
 
 ## What's New
 
-**2.0.50 adds difficulty filters to Set Guides.** For Carnage, Havoc, Mayhem and Ruin, choose **Normal** or **Hard + Normal** to include lower-chance Gold Bag farms. **Hard** remains the default. Open **Set map** to see your filtered locations.
+**2.0.56 brings crafting into one view.** Open **Library → Crafting** to browse recipes, liniments, talismans and fragments. Filter fragments by stat or skill level.
 
-Updating from 2.0.47? You also get the new library layout and set bonus previews. Find your saved builds under **RoR Builder**.
+**Updating from 2.0.50?** In **RoR Builder → Compare sets**, try two combinations of armor and jewelry side by side. Swap individual pieces to see which bonuses you gain or lose. Equipment now covers 41 armor set families across Tiers 1–8, including Devastator and Annihilator.
 
 [See what changed in each version](WHATS-NEW.md) · [Browse previous releases](https://github.com/JFAzolol/Reckoning-Codex/releases)
 

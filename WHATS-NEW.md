@@ -2,16 +2,40 @@
 
 [Download the latest Windows ZIP](https://github.com/JFAzolol/Reckoning-Codex/releases/latest/download/Reckoning-Codex-Windows.zip) · [All releases and checksums](https://github.com/JFAzolol/Reckoning-Codex/releases)
 
-**Updating to 2.0.50?** Install the latest release directly from **Settings → Windows updates → Check for updates**. You can skip the intermediate versions. Use **Settings → Export backup** to keep a separate copy of your favorites, notes, builds and preferences.
+**Updating to 2.0.56?** Install the latest release directly from **Settings → Windows updates → Check for updates**. You can skip the intermediate versions. Use **Settings → Export backup** to keep a separate copy of your favorites, notes, builds and preferences.
 
 ## Highlights
 
-- **Set Guides** opens on Hard PQs. Choose **Hard + Normal** for more farming locations, then select **Set map** to see them.
-- **RoR Builder** lets you plan a rank 40 character, combine armor sets, add weapons and talismans, allocate Renown and compare saved setups.
-- **Equipment** now covers armor, weapons, jewelry, cloaks and pocket items. Start with a career, then narrow the results by slot or Renown Rank.
-- **Offline tooltips** show stats, requirements and available effect durations without leaving the guide.
+- **Compare sets** shows two outfits for the same career. Change one piece at a time to see the effect on stats and active bonuses.
+- **Equipment** lists 41 armor set families across Tiers 1–8 for all 24 careers.
+- **Crafting** groups 350 entries under four tabs. Use the stat filter to narrow down fragments.
+- **3D previews** show more armor models. Toggle the helm and cloak or switch to portraits. Weapon positions and colors are approximate.
 
 ## Version history
+
+### [2.0.56 · Crafting and character previews](https://github.com/JFAzolol/Reckoning-Codex/releases/tag/v2.0.56)
+
+Open **Library → Crafting** to browse 350 entries across Apothecary, Liniments, Talismans and Fragments. Filter fragments by stat or skill level. Archmage now appears as **Sorcerer (Order)** and the Dark Elf career as **Sorcerer (Destruction)**. Their gear and saved builds remain separate. The static 3D preview also uses different resting angles for each hand.
+
+### [2.0.55 · Weapon grips and armor models](https://github.com/JFAzolol/Reckoning-Codex/releases/tag/v2.0.55)
+
+More armor pieces now have models in RoR Builder. Weapons and shields use separate hand positions, and ranged weapons can appear on the back of a melee loadout. Some models are unavailable. Materials, dyes and weapon grips remain approximate.
+
+### [2.0.54 · 3D character previews](https://github.com/JFAzolol/Reckoning-Codex/releases/tag/v2.0.54)
+
+The 3D preview has new lighting, shadows and a stone floor. Hide the helm or cloak to inspect the rest of the outfit without changing stats. You can still switch to portraits in Equipment and Compare sets.
+
+### [2.0.53 · Mix and match set pieces](https://github.com/JFAzolol/Reckoning-Codex/releases/tag/v2.0.53)
+
+Build two combinations side by side using the equipment slots around each character. Change armor or jewelry on either side to see which set bonuses activate and how the totals change. Comparisons are temporary and leave your saved build unchanged.
+
+### [2.0.52 · Compare armor sets](https://github.com/JFAzolol/Reckoning-Codex/releases/tag/v2.0.52)
+
+Open **RoR Builder → Compare sets** to compare two complete sets for the same career. The difference column shows B minus A. Toggle set bonuses to see their contribution. The comparison excludes base stats, Renown, talismans and conditional effects.
+
+### [2.0.51 · Armor from Tier 1 to Tier 8](https://github.com/JFAzolol/Reckoning-Codex/releases/tag/v2.0.51)
+
+Equipment now lists 41 armor set families across all eight tiers for each of the 24 careers. The 22 added families include Devastator and Annihilator. Check individual pieces, rank requirements and available bonuses, or equip a set in RoR Builder.
 
 ### [2.0.50 · Gold Bag difficulty filters](https://github.com/JFAzolol/Reckoning-Codex/releases/tag/v2.0.50)
 
