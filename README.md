@@ -8,9 +8,9 @@ An unofficial offline reference for *Warhammer Online — Return of Reckoning*.
 
 ## What's New
 
-**2.0.62 adds in-game weapon and shield textures.** Open **RoR Builder → Equipment** to see the colors and patterns on your equipped gear. Shields now face outward.
+**2.0.63 adds weapons and shields to Compare sets.** In **RoR Builder → Compare sets**, try a one-handed weapon and shield against a two-handed weapon. Compare block rating, DPS and speed alongside armor stats and set bonuses without changing your saved build.
 
-Windows looks for a compatible Return of Reckoning installation in the RoR folder on local drives. If **Link game files** appears, select **art.myp** and **art2.myp** together in your game folder. These files stay on your device. Without them, the Codex uses simplified previews.
+Windows looks for a compatible Return of Reckoning installation in the RoR folder on local drives. To see detailed armor, weapon and shield textures, choose **Link game files** if available and select **art.myp** and **art2.myp** together in your game folder. These files stay on your device. Without them, the Codex uses simplified previews.
 
 [See what changed in each version](WHATS-NEW.md) · [Browse previous releases](https://github.com/JFAzolol/Reckoning-Codex/releases)
 

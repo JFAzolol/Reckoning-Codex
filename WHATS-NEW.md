@@ -2,17 +2,25 @@
 
 [Download the latest Windows ZIP](https://github.com/JFAzolol/Reckoning-Codex/releases/latest/download/Reckoning-Codex-Windows.zip) · [All releases and checksums](https://github.com/JFAzolol/Reckoning-Codex/releases)
 
-**Updating to 2.0.62?** Install the latest release directly from **Settings → Windows updates → Check for updates**. You can skip the intermediate versions. Use **Settings → Export backup** to keep a separate copy of your favorites, notes, builds and preferences.
+**Updating to 2.0.63?** Install the latest release directly from **Settings → Windows updates → Check for updates**. You can skip the intermediate versions. Use **Settings → Export backup** to keep a separate copy of your favorites, notes, builds and preferences.
 
 ## Highlights
 
 - **Weapon previews** use local game textures for 2,386 of the 2,389 selectable items, including all 375 shields. Some previews use a shared or substitute model.
 - **RoR Builder** lists 23 careers, including Bright Wizard and Sorcerer. Older Archmage builds remain stored locally and are hidden from the list.
-- **Compare sets** shows two outfits side by side. Swap individual pieces to compare stats and active bonuses. Use **Idle** to pause either character.
+- **Compare sets** lets you mix armor, jewelry, weapons and shields on both sides. Compare stats and active set bonuses. Use **Idle** to pause either character.
 - **Equipment** lists 41 armor set families across Tiers 1–8.
 - **Crafting** groups 350 entries under four tabs. Use the stat filter to narrow down fragments.
 
 ## Version history
+
+### [2.0.63 · Armor textures and weapon comparisons](https://github.com/JFAzolol/Reckoning-Codex/releases/tag/v2.0.63)
+
+In **RoR Builder → Compare sets**, try a weapon and shield on one side and a two-handed weapon on the other. The table shows block rating, DPS and speed by slot alongside equipment stats and active set bonuses. Ranged weapons are available to eligible careers.
+
+Choosing a two-handed weapon clears that side’s off-hand slot. Changing careers clears both weapon selections. Comparisons leave your saved build unchanged.
+
+**Equipment** and **Compare sets** now read higher-resolution armor textures and masks from a compatible **art2.myp**. Windows checks local RoR folders automatically. If **Link game files** appears, select **art.myp** and **art2.myp** together in your game folder. The files stay on your device. Some belts use shared details or a waist overlay. Dyes, lighting and fit may differ from the game.
 
 ### [2.0.62 · In-game weapon and shield textures](https://github.com/JFAzolol/Reckoning-Codex/releases/tag/v2.0.62)
 
