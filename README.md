@@ -4,7 +4,15 @@ An unofficial offline reference for *Warhammer Online — Return of Reckoning*.
 
 **[Download Reckoning Codex for Windows x64 (ZIP)](https://github.com/JFAzolol/Reckoning-Codex/releases/latest/download/Reckoning-Codex-Windows.zip)**
 
-[Release notes and checksums](https://github.com/JFAzolol/Reckoning-Codex/releases/latest)
+[What's New](WHATS-NEW.md) · [Release notes and checksums](https://github.com/JFAzolol/Reckoning-Codex/releases/latest)
+
+## What's New
+
+**2.0.47 adds an offline 3D equipment preview for all 24 careers.** Open **Builds**, select a career and choose **Equip a set** or change one piece at a time. Drag to rotate and scroll to zoom. The preview is in beta. Some gear models are unavailable and colors may differ from the game.
+
+Coming from 2.0.34? You can update directly to the latest version. The new build planner, expanded equipment catalog and offline tooltips are all included.
+
+[See what changed in each version](WHATS-NEW.md) · [Browse previous releases](https://github.com/JFAzolol/Reckoning-Codex/releases)
 
 ## Get started
 
@@ -16,7 +24,7 @@ Requires Windows x64 and Microsoft Edge WebView2 Runtime. The executable is unsi
 
 ## World map
 
-Open **World map** beside **Library** in Full layout or choose **Map** in Mini mode. Switching layouts keeps the same destination. Choose a region on the world map, click a city or zone, or jump straight to a destination from the menu. Scroll to zoom and drag to pan. The maps work offline.
+Open **World map** in the top navigation bar in Full layout or choose **Map** in Mini mode. Switching layouts keeps the same destination. Choose a region on the world map, click a city or zone, or jump straight to a destination from the menu. Scroll to zoom and drag to pan. The maps work offline.
 
 ## Windows updates
 
@@ -24,6 +32,8 @@ If you have 2.0.30 or earlier, download and extract the ZIP once. Open the new c
 
 ## Inside the Codex
 
+- Saved builds with gear, talismans, Renown training, character stats and War Crest costs
+- Equipment by career, set and Renown Rank, including weapons, jewelry, cloaks and pocket items
 - Dungeons, lair bosses, tactics and loot
 - Public Quests, gear sets and collection tracking
 - Crafting ingredients, recipes and farming locations on offline maps
