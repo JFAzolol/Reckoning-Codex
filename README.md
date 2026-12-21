@@ -8,9 +8,9 @@ An unofficial offline reference for *Warhammer Online — Return of Reckoning*.
 
 ## What's New
 
-**2.0.56 brings crafting into one view.** Open **Library → Crafting** to browse recipes, liniments, talismans and fragments. Filter fragments by stat or skill level.
+**2.0.58 updates the career menus.** Choose **Bright Wizard** or **Sorcerer** without realm labels. The 23 available careers exclude Archmage. Older Archmage builds remain stored locally and are hidden from the list.
 
-**Updating from 2.0.50?** In **RoR Builder → Compare sets**, try two combinations of armor and jewelry side by side. Swap individual pieces to see which bonuses you gain or lose. Equipment now covers 41 armor set families across Tiers 1–8, including Devastator and Annihilator.
+**Updating from 2.0.56?** Open **RoR Builder → Compare sets** to try animated 3D previews. Use **Idle** under either character to pause its motion while you inspect the equipment.
 
 [See what changed in each version](WHATS-NEW.md) · [Browse previous releases](https://github.com/JFAzolol/Reckoning-Codex/releases)
 

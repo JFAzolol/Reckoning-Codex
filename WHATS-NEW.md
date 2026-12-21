@@ -2,16 +2,24 @@
 
 [Download the latest Windows ZIP](https://github.com/JFAzolol/Reckoning-Codex/releases/latest/download/Reckoning-Codex-Windows.zip) · [All releases and checksums](https://github.com/JFAzolol/Reckoning-Codex/releases)
 
-**Updating to 2.0.56?** Install the latest release directly from **Settings → Windows updates → Check for updates**. You can skip the intermediate versions. Use **Settings → Export backup** to keep a separate copy of your favorites, notes, builds and preferences.
+**Updating to 2.0.58?** Install the latest release directly from **Settings → Windows updates → Check for updates**. You can skip the intermediate versions. Use **Settings → Export backup** to keep a separate copy of your favorites, notes, builds and preferences.
 
 ## Highlights
 
-- **Compare sets** shows two outfits for the same career. Change one piece at a time to see the effect on stats and active bonuses.
-- **Equipment** lists 41 armor set families across Tiers 1–8 for all 24 careers.
+- **RoR Builder** lists 23 careers, including Bright Wizard and Sorcerer. Older Archmage builds remain stored locally and are hidden from the list.
+- **Compare sets** shows two outfits side by side. Swap individual pieces to compare stats and active bonuses. Use **Idle** to pause either character.
+- **Equipment** lists 41 armor set families across Tiers 1–8.
 - **Crafting** groups 350 entries under four tabs. Use the stat filter to narrow down fragments.
-- **3D previews** show more armor models. Toggle the helm and cloak or switch to portraits. Weapon positions and colors are approximate.
 
 ## Version history
+
+### [2.0.58 · Career choices in RoR Builder](https://github.com/JFAzolol/Reckoning-Codex/releases/tag/v2.0.58)
+
+Career menus now offer 23 choices. **Bright Wizard** and **Sorcerer** appear without realm labels. Archmage is hidden from the menus, including **New build** and **Compare sets**. Existing Archmage builds stay in local storage with their equipment intact and are hidden from the saved builds list.
+
+### [2.0.57 · Animated equipment previews](https://github.com/JFAzolol/Reckoning-Codex/releases/tag/v2.0.57)
+
+In **RoR Builder**, select **Idle** to play or pause the offline animation. Weapons and shields follow the hands as the character moves. In **Compare sets**, each preview has its own control. The animation respects reduced motion preferences. Poses and grips are approximate.
 
 ### [2.0.56 · Crafting and character previews](https://github.com/JFAzolol/Reckoning-Codex/releases/tag/v2.0.56)
 
