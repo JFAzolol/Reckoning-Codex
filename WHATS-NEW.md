@@ -2,15 +2,30 @@
 
 [Download the latest Windows ZIP](https://github.com/JFAzolol/Reckoning-Codex/releases/latest/download/Reckoning-Codex-Windows.zip) · [All releases and checksums](https://github.com/JFAzolol/Reckoning-Codex/releases)
 
-**Coming from 2.0.34?** Install 2.0.47 directly from **Settings → Windows updates → Check for updates**. You can skip the intermediate versions. Use **Settings → Export backup** to keep a separate copy of your favorites, notes, builds and preferences.
+**Updating to 2.0.50?** Install the latest release directly from **Settings → Windows updates → Check for updates**. You can skip the intermediate versions. Use **Settings → Export backup** to keep a separate copy of your favorites, notes, builds and preferences.
 
 ## Highlights
 
-- **Builds** lets you plan a rank 40 character, combine armor sets, add weapons and talismans, allocate Renown and compare saved setups.
+- **Set Guides** opens on Hard PQs. Choose **Hard + Normal** for more farming locations, then select **Set map** to see them.
+- **RoR Builder** lets you plan a rank 40 character, combine armor sets, add weapons and talismans, allocate Renown and compare saved setups.
 - **Equipment** now covers armor, weapons, jewelry, cloaks and pocket items. Start with a career, then narrow the results by slot or Renown Rank.
 - **Offline tooltips** show stats, requirements and available effect durations without leaving the guide.
 
 ## Version history
+
+### [2.0.50 · Gold Bag difficulty filters](https://github.com/JFAzolol/Reckoning-Codex/releases/tag/v2.0.50)
+
+In Set Guides, choose **Hard**, **Normal** or **Hard + Normal** for Carnage, Havoc, Mayhem and Ruin. Hard remains the default. The other options include 133 Normal PQs with a lower Gold Bag chance, based on their recorded reward grade. The set map follows your selection. Reset returns to Hard.
+
+### [2.0.49 · Gold Bag farming maps](https://github.com/JFAzolol/Reckoning-Codex/releases/tag/v2.0.49)
+
+Set Guides and set maps now focus on 146 Hard Public Quests across seven sets. The full Public Quests library still lists all 406 encounters. Beastlord hunts remain separate. Individual Gold Bags are not guaranteed.
+
+### [2.0.48 · RoR Builder and library navigation](https://github.com/JFAzolol/Reckoning-Codex/releases/tag/v2.0.48)
+
+Builds is now RoR Builder. Browse All entries by category, compare dungeon entrances, ranks and realms, and filter grouped lists. Updated spacing and translucent backgrounds make the library easier to scan.
+
+Hover over a set in Set Guides to preview career bonuses. Open Bonuses & gear to inspect individual pieces.
 
 ### [2.0.47 · 3D equipment preview (beta)](https://github.com/JFAzolol/Reckoning-Codex/releases/tag/v2.0.47)
 
