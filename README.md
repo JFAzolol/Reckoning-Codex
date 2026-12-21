@@ -8,9 +8,9 @@ An unofficial offline reference for *Warhammer Online — Return of Reckoning*.
 
 ## What's New
 
-**2.0.58 updates the career menus.** Choose **Bright Wizard** or **Sorcerer** without realm labels. The 23 available careers exclude Archmage. Older Archmage builds remain stored locally and are hidden from the list.
+**2.0.62 adds in-game weapon and shield textures.** Open **RoR Builder → Equipment** to see the colors and patterns on your equipped gear. Shields now face outward.
 
-**Updating from 2.0.56?** Open **RoR Builder → Compare sets** to try animated 3D previews. Use **Idle** under either character to pause its motion while you inspect the equipment.
+Windows looks for a compatible Return of Reckoning installation in the RoR folder on local drives. If **Link game files** appears, select **art.myp** and **art2.myp** together in your game folder. These files stay on your device. Without them, the Codex uses simplified previews.
 
 [See what changed in each version](WHATS-NEW.md) · [Browse previous releases](https://github.com/JFAzolol/Reckoning-Codex/releases)
 

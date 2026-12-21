@@ -2,16 +2,37 @@
 
 [Download the latest Windows ZIP](https://github.com/JFAzolol/Reckoning-Codex/releases/latest/download/Reckoning-Codex-Windows.zip) · [All releases and checksums](https://github.com/JFAzolol/Reckoning-Codex/releases)
 
-**Updating to 2.0.58?** Install the latest release directly from **Settings → Windows updates → Check for updates**. You can skip the intermediate versions. Use **Settings → Export backup** to keep a separate copy of your favorites, notes, builds and preferences.
+**Updating to 2.0.62?** Install the latest release directly from **Settings → Windows updates → Check for updates**. You can skip the intermediate versions. Use **Settings → Export backup** to keep a separate copy of your favorites, notes, builds and preferences.
 
 ## Highlights
 
+- **Weapon previews** use local game textures for 2,386 of the 2,389 selectable items, including all 375 shields. Some previews use a shared or substitute model.
 - **RoR Builder** lists 23 careers, including Bright Wizard and Sorcerer. Older Archmage builds remain stored locally and are hidden from the list.
 - **Compare sets** shows two outfits side by side. Swap individual pieces to compare stats and active bonuses. Use **Idle** to pause either character.
 - **Equipment** lists 41 armor set families across Tiers 1–8.
 - **Crafting** groups 350 entries under four tabs. Use the stat filter to narrow down fragments.
 
 ## Version history
+
+### [2.0.62 · In-game weapon and shield textures](https://github.com/JFAzolol/Reckoning-Codex/releases/tag/v2.0.62)
+
+In **RoR Builder → Equipment**, weapons and shields can now show colors and patterns from your local game files. Shields face outward so you can see the design. For example, equip **Shieldbearer’s Aspis of Anathema** on a Black Guard to see its red and gold pattern.
+
+Windows checks the RoR folder on local drives. If **Link game files** appears, select **art.myp** and **art2.myp** together in your Return of Reckoning folder. The files stay on your device. You can still use the Codex without a game installation.
+
+The preview supports base textures for all 375 shields. Some items share models, and the three Gifts still use illustrations. Dyes, lighting and layered effects may differ from the game.
+
+### [2.0.61 · Shield alignment and offline previews](https://github.com/JFAzolol/Reckoning-Codex/releases/tag/v2.0.61)
+
+Equipment corrects sideways shields, displaced weapons and a miniature bow. If the matching model is unavailable, the preview shows a substitute labeled **Approximate model**. These visual changes leave your equipment and stats unchanged.
+
+### [2.0.60 · Local weapon models](https://github.com/JFAzolol/Reckoning-Codex/releases/tag/v2.0.60)
+
+RoR Builder can load models for 834 additional weapons from a compatible **art2.myp**. Windows checks the RoR folder on local drives. If needed, use **Link art2.myp** in Equipment. Game files stay on your device.
+
+### [2.0.59 · Weapon finishes](https://github.com/JFAzolol/Reckoning-Codex/releases/tag/v2.0.59)
+
+RoR Builder now highlights the edges of blades and other weapons using the shape of the model. This removes the repeating stripes on metal surfaces. Four more weapons have 3D previews.
 
 ### [2.0.58 · Career choices in RoR Builder](https://github.com/JFAzolol/Reckoning-Codex/releases/tag/v2.0.58)
 
