@@ -8,9 +8,9 @@ An unofficial offline reference for *Warhammer Online — Return of Reckoning*.
 
 ## What's New
 
-**2.0.47 adds an offline 3D equipment preview for all 24 careers.** Open **Builds**, select a career and choose **Equip a set** or change one piece at a time. Drag to rotate and scroll to zoom. The preview is in beta. Some gear models are unavailable and colors may differ from the game.
+**2.0.50 adds difficulty filters to Set Guides.** For Carnage, Havoc, Mayhem and Ruin, choose **Normal** or **Hard + Normal** to include lower-chance Gold Bag farms. **Hard** remains the default. Open **Set map** to see your filtered locations.
 
-Coming from 2.0.34? You can update directly to the latest version. The new build planner, expanded equipment catalog and offline tooltips are all included.
+Updating from 2.0.47? You also get the new library layout and set bonus previews. Find your saved builds under **RoR Builder**.
 
 [See what changed in each version](WHATS-NEW.md) · [Browse previous releases](https://github.com/JFAzolol/Reckoning-Codex/releases)
 
