@@ -2,10 +2,11 @@
 
 [Download the latest Windows ZIP](https://github.com/JFAzolol/Reckoning-Codex/releases/latest/download/Reckoning-Codex-Windows.zip) · [All releases and checksums](https://github.com/JFAzolol/Reckoning-Codex/releases)
 
-**Updating to 2.0.63?** Install the latest release directly from **Settings → Windows updates → Check for updates**. You can skip the intermediate versions. Use **Settings → Export backup** to keep a separate copy of your favorites, notes, builds and preferences.
+**Updating to 2.0.64?** Install the latest release directly from **Settings → Windows updates → Check for updates**. You can skip the intermediate versions. Use **Settings → Export backup** to keep a separate copy of your favorites, notes, builds and preferences.
 
 ## Highlights
 
+- **Home** puts search and My Favorites together. Open **Maps** for World map and Zone maps, or **Guides** for Set guides and Public Quests.
 - **Weapon previews** use local game textures for 2,386 of the 2,389 selectable items, including all 375 shields. Some previews use a shared or substitute model.
 - **RoR Builder** lists 23 careers, including Bright Wizard and Sorcerer. Older Archmage builds remain stored locally and are hidden from the list.
 - **Compare sets** lets you mix armor, jewelry, weapons and shields on both sides. Compare stats and active set bonuses. Use **Idle** to pause either character.
@@ -13,6 +14,18 @@
 - **Crafting** groups 350 entries under four tabs. Use the stat filter to narrow down fragments.
 
 ## Version history
+
+### [2.0.64 · A new look for Home, Library and RoR Builder](https://github.com/JFAzolol/Reckoning-Codex/releases/tag/v2.0.64)
+
+The new red shield and open book identify Reckoning Codex on Windows, in the app and on the browser tab.
+
+- **Home** keeps search and My Favorites together. Press **Ctrl + K** to start a search. Select **Mini mode** in the top bar or use **Ctrl + Shift + M** to switch layouts.
+- **Library** has a collapsible **Sidebar** and a **Filters** button for zone, level and sort order. The button shows how many options have changed.
+- **Maps** opens World map or Zone maps. **Guides** contains Set guides and Public Quests. Open **More (•••)** for Item index, New entry and Share copy.
+- **RoR Builder** adds zoom buttons and a softer background. Hover over a 3D model to see which textures loaded. In **Compare sets**, each character has its own camera controls.
+- **What’s New** opens at the latest changes. Scroll through earlier notes while keeping the close button in view.
+
+Windows checks local RoR folders automatically. To link game files manually, use the game files button in RoR Builder and select **art.myp** and **art2.myp** together. Your files stay on your device.
 
 ### [2.0.63 · Armor textures and weapon comparisons](https://github.com/JFAzolol/Reckoning-Codex/releases/tag/v2.0.63)
 

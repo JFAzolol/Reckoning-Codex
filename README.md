@@ -8,9 +8,9 @@ An unofficial offline reference for *Warhammer Online — Return of Reckoning*.
 
 ## What's New
 
-**2.0.63 adds weapons and shields to Compare sets.** In **RoR Builder → Compare sets**, try a one-handed weapon and shield against a two-handed weapon. Compare block rating, DPS and speed alongside armor stats and set bonuses without changing your saved build.
+**2.0.64 brings a new look to Home, Library and RoR Builder.** Look for the red shield with an open book. Press **Ctrl + K** to search and open **Mini mode** directly from the top bar. In Library, use **Sidebar** to show or hide categories and **Filters** to change the zone, level or sort order.
 
-Windows looks for a compatible Return of Reckoning installation in the RoR folder on local drives. To see detailed armor, weapon and shield textures, choose **Link game files** if available and select **art.myp** and **art2.myp** together in your game folder. These files stay on your device. Without them, the Codex uses simplified previews.
+In **RoR Builder → Compare sets**, zoom each character independently. Hover over the models to see which textures loaded. Windows checks local RoR folders automatically. To choose your files manually, select **Game files · Auto** in Windows or **Link game files** in the HTML edition. Choose **art.myp** and **art2.myp** together. Game files stay on your device.
 
 [See what changed in each version](WHATS-NEW.md) · [Browse previous releases](https://github.com/JFAzolol/Reckoning-Codex/releases)
 
@@ -24,7 +24,7 @@ Requires Windows x64 and Microsoft Edge WebView2 Runtime. The executable is unsi
 
 ## World map
 
-Open **World map** in the top navigation bar in Full layout or choose **Map** in Mini mode. Switching layouts keeps the same destination. Choose a region on the world map, click a city or zone, or jump straight to a destination from the menu. Scroll to zoom and drag to pan. The maps work offline.
+Open **Maps → World map** in Full layout or choose **Map** in Mini mode. Switching layouts keeps the same destination. Choose a region on the world map, click a city or zone, or jump straight to a destination from the menu. Scroll to zoom and drag to pan. The maps work offline.
 
 ## Windows updates
 
