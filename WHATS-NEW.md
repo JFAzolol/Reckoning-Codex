@@ -1,10 +1,28 @@
 # What's New in Reckoning Codex
 
-[Download the latest Windows ZIP](https://github.com/JFAzolol/Reckoning-Codex/releases/latest/download/Reckoning-Codex-Windows.zip) · [All releases and checksums](https://github.com/JFAzolol/Reckoning-Codex/releases)
+**[Download Reckoning Codex 2.0.69 for Windows x64](https://github.com/JFAzolol/Reckoning-Codex/releases/download/v2.0.69/Reckoning-Codex-Windows.zip)** (1.63 GiB)
 
-**Updating to 2.0.64?** Install the latest release directly from **Settings → Windows updates → Check for updates**. You can skip the intermediate versions. Use **Settings → Export backup** to keep a separate copy of your favorites, notes, builds and preferences.
+**Manual update required.** Older in-app updaters cannot install this version. Use the download above. The GitHub Latest link stays on 2.0.64 for legacy installations.
 
-## Highlights
+1. Export a personal backup in Settings and save it outside the app folder. Close all copies.
+2. Extract the entire ZIP into a new folder. Keep Library, photos and the DLL files together. Run `Windows\Reckoning-Codex.exe` directly. Existing shortcuts may still point to an older version.
+3. Select `interface.myp`, `art.myp` and `art2.myp` together from your own game folder for icons, maps and 3D equipment. Add `art3.myp` for Ready motion. You can also continue without game files.
+
+## Version history
+
+### [2.0.69 · Guide images and equipment previews](https://github.com/JFAzolol/Reckoning-Codex/releases/tag/v2.0.69)
+
+Created by Azolol and the CYA guild in Return of Reckoning.
+
+- Browse 651 edited guide images across 148 guides. Click outside an enlarged picture to return to the same image.
+- Find dungeon encounters by category icons. Read revised tactics, crafting notes, Ward requirements and set bonuses. Combined item effects now show separate values.
+- Compare equipment with improved weapon placement and Ready previews. Some poses and gameplay values are approximate.
+- Export personal changes in a smaller JSON backup. Older backups can still be imported. Share Copy has been removed.
+- The original book colors now carry through to small Windows icons. The home background is restored.
+
+**Windows ZIP SHA-256** `eccfa4d387f0d3f22c2b2accf101a0b777f255447da0961f93e206f4c39bfcf3`
+
+### Highlights through 2.0.64
 
 - **Home** puts search and My Favorites together. Open **Maps** for World map and Zone maps, or **Guides** for Set guides and Public Quests.
 - **Weapon previews** use local game textures for 2,386 of the 2,389 selectable items, including all 375 shields. Some previews use a shared or substitute model.
@@ -12,8 +30,6 @@
 - **Compare sets** lets you mix armor, jewelry, weapons and shields on both sides. Compare stats and active set bonuses. Use **Idle** to pause either character.
 - **Equipment** lists 41 armor set families across Tiers 1–8.
 - **Crafting** groups 350 entries under four tabs. Use the stat filter to narrow down fragments.
-
-## Version history
 
 ### [2.0.64 · A new look for Home, Library and RoR Builder](https://github.com/JFAzolol/Reckoning-Codex/releases/tag/v2.0.64)
 
