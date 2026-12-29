@@ -1,14 +1,31 @@
 # What's New in Reckoning Codex
 
-**[Download Reckoning Codex 2.0.69 for Windows x64](https://github.com/JFAzolol/Reckoning-Codex/releases/download/v2.0.69/Reckoning-Codex-Windows.zip)** (1.63 GiB)
+**[Download Reckoning Codex 2.0.72 for Windows x64](https://github.com/JFAzolol/Reckoning-Codex/releases/download/v2.0.72/Reckoning-Codex-2.0.72-Windows-x64.zip)** (1.64 GiB)
 
-**Manual update required.** Older in-app updaters cannot install this version. Use the download above. The GitHub Latest link stays on 2.0.64 for legacy installations.
+Use the direct download above. GitHub’s Latest link stays on 2.0.64 for legacy updaters. You can install 2.0.72 directly.
 
-1. Export a personal backup in Settings and save it outside the app folder. Close all copies.
-2. Extract the entire ZIP into a new folder. Keep Library, photos and the DLL files together. Run `Windows\Reckoning-Codex.exe` directly. Existing shortcuts may still point to an older version.
-3. Select `interface.myp`, `art.myp` and `art2.myp` together from your own game folder for icons, maps and 3D equipment. Add `art3.myp` for Ready motion. You can also continue without game files.
+**Install or upgrade before 28 January 2027 at 09:31 UTC.** The signed installation manifest expires then. Installed copies can still be opened afterward. The Windows executables do not have an Authenticode signature.
+
+**Updating 2.0.71?** Export a backup outside the app folder and close the app. Extract the 2.0.72 ZIP into the folder that already contains **App**. Keep the old files. Both Setup programs should now be together inside App. Run **Setup72.exe** and select **Back up and update**. To return to 2.0.71, choose **Restore previous** and open **Setup71.exe**. Changes made in 2.0.72 stay in its separate profile.
+
+**Coming from 2.0.69 or earlier?** Keep your old installation separate. Profiles and backups from before 2.0.71 cannot be imported. New installations start with an empty profile.
 
 ## Version history
+
+### [2.0.72 · Windows updates and window recovery](https://github.com/JFAzolol/Reckoning-Codex/releases/tag/v2.0.72)
+
+- Install directly or upgrade from 2.0.71. The installer saves a separate copy of the previous profile before switching versions.
+- Full and Mini window positions are saved together. If the layout file is damaged, the app tries the previous saved layout on startup.
+
+### [2.0.71 · Personal profiles and guide navigation](https://github.com/JFAzolol/Reckoning-Codex/releases/tag/v2.0.71)
+
+- Save characters, builds, favorites and notes in a new local profile. Export a personal backup, restore a local copy or undo a restore in **Settings → Backup & Recovery**.
+- Zoom guide images with the wheel, drag to pan and press **0** to fit. Search equipment by name or ID.
+- Find session events in Diagnostics and acknowledgments under Credits & Licenses.
+
+### 2.0.70 · Internal installation tests
+
+This build was used to test installation, upgrades and rollback. It was never distributed. You can go directly to 2.0.72.
 
 ### [2.0.69 · Guide images and equipment previews](https://github.com/JFAzolol/Reckoning-Codex/releases/tag/v2.0.69)
 
