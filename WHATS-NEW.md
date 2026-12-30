@@ -1,16 +1,40 @@
 # What's New in Reckoning Codex
 
-**[Download Reckoning Codex 2.0.72 for Windows x64](https://github.com/JFAzolol/Reckoning-Codex/releases/download/v2.0.72/Reckoning-Codex-2.0.72-Windows-x64.zip)** (1.64 GiB)
+**[Download Reckoning Codex 2.2.0 for Windows x64](https://github.com/JFAzolol/Reckoning-Codex/releases/download/v2.2.0/Reckoning-Codex-2.2.0-Windows-x64.zip)** (1.63 GiB)
 
-Use the direct download above. GitHub’s Latest link stays on 2.0.64 for legacy updaters. You can install 2.0.72 directly.
+GitHub’s Latest link stays on 2.0.64 for legacy updaters. Use the direct link above to install 2.2.0.
 
-**Install or upgrade before 28 January 2027 at 09:31 UTC.** The signed installation manifest expires then. Installed copies can still be opened afterward. The Windows executables do not have an Authenticode signature.
+**Install or upgrade before 28 January 2027 at 14:14 UTC.** The signed installation manifest expires then. Installed copies can still open afterward. The Windows executables do not have an Authenticode signature.
 
-**Updating 2.0.71?** Export a backup outside the app folder and close the app. Extract the 2.0.72 ZIP into the folder that already contains **App**. Keep the old files. Both Setup programs should now be together inside App. Run **Setup72.exe** and select **Back up and update**. To return to 2.0.71, choose **Restore previous** and open **Setup71.exe**. Changes made in 2.0.72 stay in its separate profile.
+## Get started
 
-**Coming from 2.0.69 or earlier?** Keep your old installation separate. Profiles and backups from before 2.0.71 cannot be imported. New installations start with an empty profile.
+Close all copies of Reckoning Codex. Extract the entire ZIP into a writable folder and keep **App** and **feed-…** together. Open **App/Setup220.exe** to install and launch. Windows x64 and Microsoft Edge WebView2 Runtime are required.
+
+**Upgrading from 2.0.71 or later?** Export a backup outside the app folder. Extract into the folder that already contains **App**. Keep the existing files, open **Setup220.exe** inside App and choose **Back up and update**. To roll back, choose **Restore previous** and use your previous launcher.
+
+**Coming from 2.0.69 or earlier?** Extract to a new folder. Keep the old copy separate. The new profile starts empty and cannot import backups from before 2.0.71.
+
+For icons, maps and 3D previews, select interface.myp, art.myp and art2.myp together from your own game folder. Add art3.myp for Ready animation. Text mode works without game files.
 
 ## Version history
+
+### [2.2.0 · 3D lighting and update notifications](https://github.com/JFAzolol/Reckoning-Codex/releases/tag/v2.2.0)
+
+Equipment and Compare sets now use softer ground shadows, material-specific highlights and smoother Ready loops. All 23 selectable careers and nine body types were tested.
+
+In **Settings → Updates**, choose **Check for updates** or turn on automatic checks at startup and every 24 hours. Checks are off by default. They look at public GitHub releases even when Latest points to an older version. **View release on GitHub** opens the download page. Downloads and installations remain manual.
+
+### [2.1.0 · A modular offline library](https://github.com/JFAzolol/Reckoning-Codex/releases/tag/v2.1.0)
+
+The game tables, interface code and artwork now have separate sources. The build checks these inputs before packaging them into the offline library. Search and guides work without an internet connection.
+
+### [2.0.74 · Sources and software licenses](https://github.com/JFAzolol/Reckoning-Codex/releases/tag/v2.0.74)
+
+**Settings → Credits & Licenses** lists guide images, data sources and software acknowledgments. You can read the complete Microsoft WebView2 license and notices inside the app.
+
+### [2.0.73 · More efficient 3D previews](https://github.com/JFAzolol/Reckoning-Codex/releases/tag/v2.0.73)
+
+Equipment and Compare sets reuse the background and shadows while the camera is still. Graphics data is loaded as needed. Idle animation keeps the existing 15 and 24 FPS settings.
 
 ### [2.0.72 · Windows updates and window recovery](https://github.com/JFAzolol/Reckoning-Codex/releases/tag/v2.0.72)
 
